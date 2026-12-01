@@ -1,0 +1,55 @@
+/* ===== NOSOTROS - GRID POR AREAS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Poppins:wght@400;700&display=swap');
+
+.fuente-titulo {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 3rem;
+}
+
+.layout-nosotros {
+  display: grid;
+  grid-template-columns: 1fr 1fr 300px;
+  grid-template-areas:
+    "header header header"
+    "columna1 columna2 publicidad"
+    "footer footer footer";
+  gap: 15px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.area-header { grid-area: header; background: #222; color: white; text-align: center; padding: 12px; }
+.area-columna1 { grid-area: columna1; border: 1px solid #ccc; padding: 15px; }
+.area-columna2 { grid-area: columna2; border: 1px solid #ccc; padding: 15px; }
+.area-publicidad { grid-area: publicidad; border: 1px solid #ccc; padding: 10px; text-align: center; }
+.area-footer { grid-area: footer; background: #222; color: white; text-align: center; padding: 12px; }
+
+.texto-columnas {
+  column-count: 2;
+  column-gap: 25px;
+  column-rule: 1px solid #ddd;
+  text-align: justify;
+  font-family: 'Poppins', sans-serif;
+}
+
+.titulo-columna {
+  color: #c65d21;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* En celular se pone todo uno debajo de otro */
+@media (max-width: 768px) {
+  .layout-nosotros {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "columna1"
+      "columna2"
+      "publicidad"
+      "footer";
+  }
+  .texto-columnas { column-count: 1; }
+}

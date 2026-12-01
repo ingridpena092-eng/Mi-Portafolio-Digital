@@ -1,0 +1,7 @@
+body { background-color: #fff5f8; font-family: Arial, sans-serif; }
+h1, h2, h3 { color: #880e4f; }
+.titulo-seccion { color: #880e4f; }
+.card { border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.img-equipo { width: 150px; height: 150px; object-fit: cover; }
+footer { margin-top: 40px; }
+.carousel-item img { height: 420px; object-fit: cover; }
