@@ -1,0 +1,114 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0; /* Quita los márgenes predeterminados */
+    padding: 0; /* Quita los espacios predeterminados */
+    box-sizing: border-box; /* Incluye el borde dentro del tamaño */
+
+    --color1: #0787B7; /* Azul de la cabecera y pie */
+    --color2: #00AEEF; /* Azul secundario */
+    --color3: #F2C029; /* Amarillo de los títulos */
+    --color4: #F2A21E; /* Dorado de los bordes */
+    --color5: #F2F2F2; /* Gris claro */
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    width: 800px; /* Ancho de la página */
+    margin: 20px auto; /* Centra la página */
+}
+
+/* CABECERA */
+header {
+    display: flex; /* Activa Flexbox */
+    flex-direction: row; /* Coloca elementos en fila */
+    justify-content: space-between; /* Separa los elementos */
+    align-items: center; /* Centra verticalmente */
+    background-color: var(--color1); /* Fondo azul */
+    padding: 10px; /* Espacio interior */
+    margin: 5px; /* Espacio exterior */
+}
+
+/* IMÁGENES DE LA CABECERA */
+header img {
+    max-height: 50px; /* Limita la altura de las imágenes */
+    width: auto; /* Conserva la proporción */
+}
+
+/* MENÚ */
+nav {
+    display: flex; /* Activa Flexbox */
+    flex-direction: row; /* Coloca enlaces en fila */
+    justify-content: flex-end; /* Alinea a la derecha */
+    margin: 5px; /* Espacio exterior */
+}
+
+nav a {
+    padding: 10px; /* Espacio alrededor de los enlaces */
+}
+
+/* CONTENIDO */
+#contenido {
+    display: flex; /* Activa Flexbox */
+    flex-direction: row; /* Coloca las cajas en fila */
+    justify-content: space-between; /* Distribuye las cajas */
+    margin: 5px; /* Espacio exterior */
+}
+
+/* CAJAS DE CONTENIDO */
+.contenido {
+    margin: 5px; /* Margen exterior */
+    padding: 10px; /* Espacio interior */
+    border: 2px solid var(--color4); /* Borde dorado */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif; /* Tipo de letra */
+}
+
+/* TÍTULOS */
+h4 {
+    text-align: center; /* Centra los títulos */
+    color: var(--color3); /* Color amarillo */
+    background-color: var(--color5); /* Fondo gris claro */
+}
+
+
+/* PIE DE PÁGINA */
+#pie {
+    display: flex; /* Activa Flexbox */
+    flex-direction: row; /* Organiza las columnas horizontalmente */
+    justify-content: space-around; /* Distribuye las columnas */
+    align-items: flex-start; /* Alinea el contenido arriba */
+    background-color: var(--color1); /* Fondo azul */
+    color: white; /* Letras blancas */
+    width: 100%; /* Ocupa todo el ancho */
+    min-height: 170px; /* Altura mínima */
+    padding: 20px; /* Espacio interior */
+    margin: 5px; /* Espacio exterior */
+    font-size: 12px; /* Tamaño de letra */
+    line-height: 1.4; /* Separación entre líneas */
+}
+
+#pie h5 {
+    margin-bottom: 8px; /* Separa los títulos del contenido */
+}
+
+
+
+/* ICONOS DE REDES SOCIALES */
+.redes a {
+    display: inline-flex; /* Coloca los iconos en fila */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    width: 25px; /* Ancho del recuadro */
+    height: 25px; /* Alto del recuadro */
+    background-color: white; /* Fondo blanco */
+    margin: 5px; /* Espacio entre iconos */
+    text-decoration: none; /* Quita el subrayado */
+}
+
+.redes img {
+    width: 18px; /* Tamaño de la imagen */
+    height: 18px; /* Tamaño de la imagen */
+    object-fit: contain; /* Mantiene la proporción */
+}
+
+

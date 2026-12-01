@@ -1,0 +1,51 @@
+
+/* DISEÑO GENERAL */
+body {
+    background-color: #f4f0e8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333333;
+}
+
+/* CONTENEDOR PRINCIPAL */
+div {
+    background-color: white;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+    color: #76528b;
+    text-align: center;
+    font-size: 35px;
+}
+
+/* SUBTITULOS */
+h2 {
+    color: #bd7891;
+    border-bottom: 2px solid #e8cbd5;
+    padding-bottom: 8px;
+}
+
+/* PARRAFOS */
+p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* IMAGENES */
+img {
+    width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}

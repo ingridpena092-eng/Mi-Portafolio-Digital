@@ -1,0 +1,121 @@
+
+/* ESTILOS GENERALES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+/* ENCABEZADO Y MENU FIJO */
+.encabezado {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: white;
+    border-bottom: 2px solid #777;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* TITULO DE LA IZQUIERDA */
+.titulo h1 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 0;
+}
+
+.titulo h2 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    margin: 0;
+}
+
+/* BARRA DE NAVEGACION */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 18px;
+}
+
+.grupo-enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #244b9b;
+    text-decoration: underline;
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenido {
+    border: 2px solid #888;
+    margin: 15px;
+    padding: 20px;
+    min-height: 500px;
+}
+
+/* LOGO */
+.logo {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin-bottom: 35px;
+}
+
+/* SECCIONES DE PELICULAS */
+section {
+    margin-bottom: 30px;
+    scroll-margin-top: 110px;
+}
+
+section h3 {
+    color: #244b9b;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+section ol {
+    padding-left: 25px;
+    margin-top: 0;
+}
+
+section li {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ADAPTACION PARA CELULARES */
+@media (max-width: 700px) {
+    .encabezado {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        justify-content: flex-start;
+    }
+
+    .contenido {
+        margin: 10px;
+        padding: 15px;
+    }
+}

@@ -1,0 +1,127 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* STICKY - Cabecera */
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f5b301; /* Amarillo del diseño */
+    padding: 18px;
+    text-align: center;
+}
+.menu a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 25px;
+}
+.menu a:hover { color: white; }
+
+/* CALC() - Hero */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    /* Ancho calculado como pide el profe */
+    width: calc(100% - 40px);
+    margin: 0 auto;
+}
+.hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+.hero p { color: #ccc; }
+
+/* Contenedor de tarjetas */
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* RELATIVE - Contenedor padre */
+.tarjeta {
+    position: relative;
+    width: 380px;
+    background: #1e232b;
+    border-radius: 10px;
+    overflow: hidden;
+    /* TRANSICIÓN suave */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* HOVER + TRANSFORM / TRANSLATE */
+.tarjeta:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(245, 179, 1, 0.4);
+}
+
+/* ASPECT-RATIO + OBJECT-FIT */
+.imagen-contenedor {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Como pide el diseño */
+    overflow: hidden;
+}
+.imagen-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* No se deforma */
+    /* FILTRO + TRANSICIÓN */
+    filter: grayscale(100%) brightness(0.8);
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+/* Al pasar el mouse, la imagen se pone a color y hace zoom */
+.tarjeta:hover img {
+    filter: grayscale(0%) brightness(1.1);
+    transform: scale(1.1) rotate(1deg);
+}
+
+.texto { padding: 20px; }
+.texto h2 { margin-bottom: 8px; }
+.texto p { color: #ccc; }
+
+/* ABSOLUTE - Etiquetas JEDI / SITH */
+.etiqueta {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: white;
+}
+.jedi { background: #00a8cc; }
+.sith { background: #e94e1b; }
+
+/* FIXED - Botón flotante */
+.btn-flotante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 100;
+    width: 55px;
+    height: 55px;
+    background: #f5b301;
+    color: black;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+.btn-flotante:hover {
+    transform: scale(1.2) rotate(-10deg);
+}
+
+.relleno { text-align: center; padding: 60px; color: #777; line-height: 3; }

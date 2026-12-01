@@ -1,0 +1,156 @@
+
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f0ff;
+    color: #333;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background: linear-gradient(135deg, #7355c7, #b18bea);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.encabezado h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* PRESENTACION */
+.presentacion {
+    background: white;
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid #a98ae5;
+    margin-bottom: 15px;
+}
+
+.presentacion h2 {
+    color: #7355c7;
+    margin-bottom: 12px;
+}
+
+.presentacion p {
+    line-height: 1.7;
+}
+
+/* SECCIONES */
+.seccion {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.seccion h2 {
+    color: #7355c7;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 27px;
+}
+
+/* TARJETAS */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #7355c7;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+    border-bottom: 4px solid #a98ae5;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    background: #eee5ff;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background: #7355c7;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 600px) {
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .presentacion {
+        width: 92%;
+        padding: 25px;
+    }
+}
+.tecnologias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 10px;
+}
+
+.tecnologia {
+    text-align: center;
+}
+
+.tecnologia img {
+    width: 90px;
+    height: 95px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border: 2px solid #eeeeee;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+}
+
+.tecnologia p {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.presentacion {
+    position: relative;
+}
+
+.presentacion .logo-instituto {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    z-index: 10;
+}

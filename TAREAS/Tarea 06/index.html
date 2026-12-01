@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominando la Fuerza del CSS</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- STICKY: Navbar que se queda pegada -->
+    <header class="menu">
+        <nav>
+            <a href="#">Personajes</a>
+            <a href="#">Naves</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- CALC(): Ancho calculado -->
+        <section class="hero">
+            <h1>DOMINANDO LA FUERZA DEL CSS</h1>
+            <p>Posicionamiento, Filtros y Transformaciones</p>
+        </section>
+
+        <section class="contenedor-tarjetas">
+            
+            <!-- RELATIVE: Es el contenedor padre -->
+            <article class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="imagenes/luke.png" alt="Luke Skywalker">
+                    <!-- ABSOLUTE: Etiqueta superpuesta -->
+                    <span class="etiqueta jedi">JEDI</span>
+                </div>
+                <div class="texto">
+                    <h2>Luke Skywalker</h2>
+                    <p>El último caballero Jedi.</p>
+                </div>
+            </article>
+
+            <!-- RELATIVE: Es el contenedor padre -->
+            <article class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="imagenes/vader.jpg" alt="Darth Vader">
+                    <!-- ABSOLUTE: Etiqueta superpuesta -->
+                    <span class="etiqueta sith">SITH</span>
+                </div>
+                <div class="texto">
+                    <h2>Darth Vader</h2>
+                    <p>Señor oscuro del Imperio.</p>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="relleno">
+            <p>Baja para probar el botón flotante y el menú sticky...</p>
+            <p>Que la fuerza te acompañe.</p>
+            <p>Que la fuerza te acompañe.</p>
+            <p>Que la fuerza te acompañe.</p>
+        </section>
+    </main>
+
+    <!-- FIXED: Botón que no se mueve con el scroll -->
+    <a href="#" class="btn-flotante">↑</a>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #102b50, #245b91, #102b50);
+    color: #ffffff;
+    padding: 30px 15px;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.encabezado img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.encabezado h1 {
+    color: #173c68;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+    background-color: #f5f8fc;
+    color: #26384d;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.autor {
+    text-align: right;
+    font-size: 13px;
+    color: #63758a;
+    margin-bottom: 20px;
+}
+
+.contenedor h2 {
+    text-align: center;
+    color: #174b80;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.introduccion {
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.contenedor h3 {
+    color: #174b80;
+    margin-bottom: 15px;
+}
+
+/* TARJETAS FLEXBOX */
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    margin: 20px 0 35px;
+}
+
+.tarjeta {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #d9e3ef;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.tarjeta img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-top: 20px;
+}
+
+/* COLORES DE LAS TARJETAS */
+.html {
+    border-top: 6px solid #e44d26;
+}
+
+.css {
+    border-top: 6px solid #1572b6;
+}
+
+.javascript {
+    border-top: 6px solid #e5c900;
+}
+
+/* LÍNEAS DIVISORIAS */
+hr {
+    border: none;
+    border-top: 2px solid #cbd8e8;
+    margin: 35px 0;
+}
+
+/* ANALOGÍA */
+.analogia .tarjeta {
+    background-color: #eaf2fb;
+}
+
+/* RESUMEN */
+.resumen {
+    background-color: #dceafa;
+    padding: 25px;
+    border-left: 6px solid #2474b9;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.resumen h3 {
+    margin-bottom: 12px;
+}
+
+.resumen p {
+    line-height: 1.7;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 700px) {
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    .encabezado h1 {
+        font-size: 22px;
+    }
+
+    .contenedor {
+        padding: 20px;
+    }
+}
+
+/* IMAGENES DE LA ANALOGIA */
+.analogia .tarjeta img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+}
+
+/* COLUMNAS DE LA ANALOGÍA */
+.analogia {
+    display: flex;
+    gap: 12px;
+    border: 3px solid #26384d;
+    padding: 12px;
+    background-color: #dceafa;
+}
+
+.analogia .tarjeta {
+    flex: 1;
+    text-align: left;
+    border: 2px solid #777;
+    border-radius: 3px;
+    padding: 12px;
+    background-color: #fff9e9;
+}
+
+.titulo-html {
+    background-color: #df5727;
+    color: white !important;
+    padding: 10px;
+    text-align: center;
+}
+
+.titulo-css {
+    background-color: #1764a5;
+    color: white !important;
+    padding: 10px;
+    text-align: center;
+}
+
+.titulo-js {
+    background-color: #4d861d;
+    color: white !important;
+    padding: 10px;
+    text-align: center;
+}
+
+.analogia .tarjeta p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+/* TARJETA DE LAS TRES CASAS */
+.casas {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 410px;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #fff9e9;
+    box-shadow: 5px 7px 10px rgba(0,0,0,0.30);
+    text-align: center;
+}
+
+.casa-item {
+    flex: 1;
+}
+
+.casa-item h3 {
+    margin-bottom: 8px;
+    color: #26384d;
+}
+
+.casa-item img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.casa-item p {
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+/* RESUMEN */
+.resumen {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #fff9e9;
+    border: 2px solid #aaa;
+    border-radius: 10px;
+    box-shadow: 3px 5px 8px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.resumen h3 {
+    text-align: left;
+    text-decoration: underline;
+}
+
+.resumen p {
+    line-height: 1.6;
+    font-style: italic;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 700px) {
+    .analogia {
+        flex-direction: column;
+    }
+
+    .casas {
+        width: 100%;
+    }
+}
